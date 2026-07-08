@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rolls-Royce — Inspiring Greatness</title>
+  <meta name="description" content="A cinematic GSAP-animated concept tribute to Rolls-Royce Motor Cars. Hand-built at Goodwood. Commissioned, never configured." />
+  <meta name="theme-color" content="#0B0B0F" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230B0B0F'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' fill='%23C9A96A' text-anchor='middle'%3ERR%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <noscript><style>#preloader{display:none !important}</style></noscript>
+</head>
+<body>
+
+  <!-- ══════════════ PRELOADER ══════════════ -->
+  <div id="preloader" aria-hidden="true">
+    <div class="pre-inner">
+      <div class="pre-logo split-chars">RR</div>
+      <div class="pre-rule"></div>
+      <div class="pre-word">ROLLS-ROYCE MOTOR CARS</div>
+    </div>
+    <div class="pre-count">00</div>
+  </div>
+
+  <!-- ══════════════ HEADER ══════════════ -->
+  <header class="site-header">
+    <a href="#top" class="brand magnetic" data-cursor>
+      <span class="brand-mono">RR</span>
+      <span class="brand-word">ROLLS&#8209;ROYCE</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="#legacy" data-cursor>Legacy</a>
+      <a href="#craft" data-cursor>Craft</a>
+      <a href="#models" data-cursor>Models</a>
+      <a href="#bespoke" data-cursor>Bespoke</a>
+    </nav>
+    <a href="#commission" class="btn btn-ghost btn-sm magnetic" data-cursor>Commission</a>
+  </header>
+
+  <main id="top">
+
+    <!-- ══════════════ HERO ══════════════ -->
+    <section class="hero" id="hero">
+      <div class="hero-blob hero-blob--1"></div>
+      <div class="hero-blob hero-blob--2"></div>
+      <div class="stars" aria-hidden="true"></div>
+      <div class="hero-ghost" aria-hidden="true">1904</div>
+
+      <p class="hero-side hero-side--left">GOODWOOD · ENGLAND</p>
+
+      <div class="hero-content">
+        <p class="eyebrow hero-eyebrow">Rolls-Royce Motor Cars — Est. 1904</p>
+        <h1 class="hero-title">
+          <span class="line line-1 split-chars"><em>Inspiring</em></span>
+          <span class="line line-2 split-chars">Greatness</span>
+        </h1>
+        <p class="hero-sub">Hand-built at Goodwood. Commissioned, never configured.<br />
+          For over a century, the extraordinary has arrived in silence.</p>
+        <div class="hero-cta">
+          <a href="#models" class="btn btn-gold magnetic" data-cursor>Explore the Marque</a>
+          <a href="#commission" class="btn btn-ghost magnetic" data-cursor>Begin Commission</a>
+        </div>
+      </div>
+
+      <div class="hero-car">
+        <svg class="car car--solid" viewBox="0 0 1400 500" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Silhouette of a Rolls-Royce coupé">
+          <defs>
+            <linearGradient id="rrBody" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#1E1E27" />
+              <stop offset="0.55" stop-color="#111116" />
+              <stop offset="1" stop-color="#08080B" />
+            </linearGradient>
+            <radialGradient id="rrShadow" cx="0.5" cy="0.5" r="0.5">
+              <stop offset="0" stop-color="#000000" stop-opacity="0.85" />
+              <stop offset="1" stop-color="#000000" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+
+          <!-- ground shadow (solid variant only) -->
+          <ellipse class="cp-shadow" cx="660" cy="452" rx="480" ry="16" fill="url(#rrShadow)" />
+
+          <!-- body outline -->
+          <path class="cp cp-body" d="M 148 398
+            C 136 386 130 366 136 336
+            C 140 310 150 292 178 282
+            C 196 276 216 272 232 270
+            C 330 236 430 206 552 198
+            C 606 194 646 198 680 208
+            C 712 218 744 232 774 244
+            C 880 250 1000 252 1114 252
+            L 1122 242 L 1158 244
+            C 1170 250 1176 274 1178 312
+            L 1178 348
+            C 1180 372 1172 388 1152 394
+            L 1132 398
+            A 92 92 0 0 0 968 398
+            L 432 398
+            A 92 92 0 0 0 268 398
+            Z" />
+
+          <!-- glasshouse -->
+          <path class="cp cp-glass" d="M 336 264
+            C 430 234 505 216 566 212
+            C 612 209 650 213 678 221
+            C 706 230 730 240 752 249
+            L 748 252
+            C 600 260 460 264 344 266
+            Z" />
+          <path class="cp cp-detail" d="M 556 213 L 588 258" />
+
+          <!-- door seam + handle -->
+          <path class="cp cp-door" d="M 596 258 C 604 300 606 350 600 396" />
+          <path class="cp cp-detail" d="M 632 292 L 674 289" stroke-linecap="round" />
+
+          <!-- character line / coachline -->
+          <path class="cp cp-line" d="M 1092 296 C 900 300 560 306 300 310" />
+
+          <!-- headlight -->
+          <path class="cp cp-detail" d="M 1094 276 C 1114 272 1136 270 1152 272" />
+          <path class="cp cp-detail" d="M 1100 288 L 1148 286" />
+
+          <!-- pantheon grille -->
+          <path class="cp cp-detail" d="M 1120 246 L 1128 348" />
+          <path class="cp cp-detail" d="M 1136 250 L 1143 346" opacity="0.6" />
+          <path class="cp cp-detail" d="M 1152 250 L 1158 346" opacity="0.6" />
+
+          <!-- spirit of ecstasy -->
+          <path class="cp cp-detail" d="M 1134 238 C 1132 226 1140 218 1150 212 C 1152 220 1146 230 1138 238" stroke-linejoin="round" />
+
+          <!-- wheels -->
+          <circle class="cp cp-wheel cp-tyre" cx="350" cy="356" r="74" />
+          <circle class="cp cp-wheel cp-rim" cx="350" cy="356" r="48" />
+          <circle class="cp cp-wheel cp-rim" cx="350" cy="356" r="13" />
+          <circle class="cp cp-wheel cp-tyre" cx="1050" cy="356" r="74" />
+          <circle class="cp cp-wheel cp-rim" cx="1050" cy="356" r="48" />
+          <circle class="cp cp-wheel cp-rim" cx="1050" cy="356" r="13" />
+
+          <!-- ground line (draw variant only) -->
+          <path class="cp cp-ground" d="M 160 448 L 1180 448" />
+        </svg>
+        <div class="car-glow" aria-hidden="true"></div>
+        <div class="car-sheen" aria-hidden="true"></div>
+      </div>
+
+      <div class="scroll-cue" aria-hidden="true">
+        <span>Scroll</span>
+        <span class="scroll-cue-line"></span>
+      </div>
+    </section>
+
+    <!-- ══════════════ MARQUEE ══════════════ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-inner">
+        <div class="marquee-chunk">
+          <span>Inspiring Greatness</span><svg class="dia" viewBox="0 0 10 10"><path d="M5 0 10 5 5 10 0 5Z"/></svg>
+          <span>Est. 1904</span><svg class="dia" viewBox="0 0 10 10"><path d="M5 0 10 5 5 10 0 5Z"/></svg>
+          <span>Goodwood, England</span><svg class="dia" viewBox="0 0 10 10"><path d="M5 0 10 5 5 10 0 5Z"/></svg>
+          <span>Spirit of Ecstasy</span><svg class="dia" viewBox="0 0 10 10"><path d="M5 0 10 5 5 10 0 5Z"/></svg>
+        </div>
+        <div class="marquee-chunk">
+          <span>Inspiring Greatness</span><svg class="dia" viewBox="0 0 10 10"><path d="M5 0 10 5 5 10 0 5Z"/></svg>
+          <span>Est. 1904</span><svg class="dia" viewBox="0 0 10 10"><path d="M5 0 10 5 5 10 0 5Z"/></svg>
+          <span>Goodwood, England</span><svg class="dia" viewBox="0 0 10 10"><path d="M5 0 10 5 5 10 0 5Z"/></svg>
+          <span>Spirit of Ecstasy</span><svg class="dia" viewBox="0 0 10 10"><path d="M5 0 10 5 5 10 0 5Z"/></svg>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══════════════ LEGACY / QUOTE ══════════════ -->
+    <section class="legacy section" id="legacy">
+      <div class="container">
+        <p class="eyebrow" data-reveal>The Legacy — 01</p>
+        <blockquote class="quote">
+          <p class="quote-text">“Take the best that exists and make it better. When it does not exist, design it. Accept nothing nearly right or good enough.”</p>
+          <cite data-reveal>— Sir Henry Royce, 1924</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ══════════════ CRAFT / BLUEPRINT ══════════════ -->
+    <section class="craft" id="craft">
+      <div class="craft-inner">
+        <div class="craft-head">
+          <p class="eyebrow" data-reveal>The Craft — 02</p>
+          <h2 class="section-title split-chars" data-reveal-title>Drawn by hand.<br />Built by sixty.</h2>
+        </div>
+
+        <div class="blueprint-stage">
+          <!-- the line-art car is cloned here by JS -->
+          <div class="callout" style="--x:36%; --y:2%;">
+            <span class="callout-label">Starlight Headliner</span>
+            <span class="callout-value">4,796 fibre-optic stars</span>
+            <span class="callout-line"></span>
+          </div>
+          <div class="callout" style="--x:62%; --y:10%;">
+            <span class="callout-label">6.75ℓ V12</span>
+            <span class="callout-value">Effortless, near-silent power</span>
+            <span class="callout-line"></span>
+          </div>
+          <div class="callout" style="--x:83%; --y:0%;">
+            <span class="callout-label">Pantheon Grille</span>
+            <span class="callout-value">Hand-polished for five hours</span>
+            <span class="callout-line"></span>
+          </div>
+          <div class="callout callout--up" style="--x:14%; --y:78%;">
+            <span class="callout-line"></span>
+            <span class="callout-label">23″ Forged Wheels</span>
+            <span class="callout-value">Self-righting RR centres</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════ MODELS ══════════════ -->
+    <section class="models" id="models">
+      <div class="models-pin">
+        <div class="models-head">
+          <p class="eyebrow">The Fleet — 03</p>
+          <h2 class="section-title">Four expressions of one ideal.</h2>
+        </div>
+
+        <div class="models-track">
+          <article class="model-card" style="--aura:#C9A96A;">
+            <span class="model-index" aria-hidden="true">01</span>
+            <div class="model-aura" aria-hidden="true"></div>
+            <h3 class="model-name">Phantom</h3>
+            <p class="model-tag">The pinnacle. A private world, eight generations deep.</p>
+            <dl class="model-specs">
+              <div><dt>Engine</dt><dd>6.75ℓ V12</dd></div>
+              <div><dt>Power</dt><dd>563 bhp</dd></div>
+              <div><dt>0–60</dt><dd>5.1 s</dd></div>
+            </dl>
+            <a class="model-link" href="#commission" data-cursor>Discover Phantom<span class="arrow">→</span></a>
+          </article>
+
+          <article class="model-card" style="--aura:#AEB6C2;">
+            <span class="model-index" aria-hidden="true">02</span>
+            <div class="model-aura" aria-hidden="true"></div>
+            <h3 class="model-name">Ghost</h3>
+            <p class="model-tag">Post opulence. Purity in motion, silence as standard.</p>
+            <dl class="model-specs">
+              <div><dt>Engine</dt><dd>6.75ℓ V12</dd></div>
+              <div><dt>Power</dt><dd>563 bhp</dd></div>
+              <div><dt>0–60</dt><dd>4.6 s</dd></div>
+            </dl>
+            <a class="model-link" href="#commission" data-cursor>Discover Ghost<span class="arrow">→</span></a>
+          </article>
+
+          <article class="model-card" style="--aura:#7D8CC9;">
+            <span class="model-index" aria-hidden="true">03</span>
+            <div class="model-aura" aria-hidden="true"></div>
+            <h3 class="model-name">Spectre</h3>
+            <p class="model-tag">The electric prophecy, fulfilled. The marque's first EV.</p>
+            <dl class="model-specs">
+              <div><dt>Drive</dt><dd>Dual motor EV</dd></div>
+              <div><dt>Power</dt><dd>577 bhp</dd></div>
+              <div><dt>0–60</dt><dd>4.4 s</dd></div>
+            </dl>
+            <a class="model-link" href="#commission" data-cursor>Discover Spectre<span class="arrow">→</span></a>
+          </article>
+
+          <article class="model-card" style="--aura:#B08D57;">
+            <span class="model-index" aria-hidden="true">04</span>
+            <div class="model-aura" aria-hidden="true"></div>
+            <h3 class="model-name">Cullinan</h3>
+            <p class="model-tag">Effortless, everywhere. Luxury beyond the last road.</p>
+            <dl class="model-specs">
+              <div><dt>Engine</dt><dd>6.75ℓ V12</dd></div>
+              <div><dt>Power</dt><dd>563 bhp</dd></div>
+              <div><dt>0–60</dt><dd>4.9 s</dd></div>
+            </dl>
+            <a class="model-link" href="#commission" data-cursor>Discover Cullinan<span class="arrow">→</span></a>
+          </article>
+        </div>
+
+        <div class="models-progress" aria-hidden="true"><span class="models-progress-bar"></span></div>
+      </div>
+    </section>
+
+    <!-- ══════════════ BESPOKE ══════════════ -->
+    <section class="bespoke section" id="bespoke">
+      <div class="container">
+        <p class="eyebrow" data-reveal>Bespoke — 04</p>
+        <h2 class="section-title split-chars" data-reveal-title>The only limit<br />is imagination.</h2>
+
+        <div class="bespoke-grid">
+          <article class="bespoke-card" data-cursor>
+            <svg class="bespoke-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M18.4 5.6 17 7M7 17l-1.4 1.4"/><circle cx="12" cy="12" r="3.2"/>
+            </svg>
+            <h3>Starlight Headliner</h3>
+            <p>A hand-woven night sky — thousands of fibre-optic stars, arranged to any constellation, any date, any memory.</p>
+          </article>
+
+          <article class="bespoke-card" data-cursor>
+            <svg class="bespoke-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="M7 9h10M7 12.5h6"/>
+            </svg>
+            <h3>The Gallery</h3>
+            <p>Commission an original artwork — porcelain, silk, or engraved gold — sealed in glass across the fascia.</p>
+          </article>
+
+          <article class="bespoke-card" data-cursor>
+            <svg class="bespoke-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 17c4-6 8-9 12-9 2.5 0 4.5 1 6 3M4 20h2.5l9-9a1.77 1.77 0 0 0-2.5-2.5l-9 9Z"/>
+            </svg>
+            <h3>The Coachline</h3>
+            <p>Painted by one artisan, in one unbroken breath, with a squirrel-hair brush. No tape. No second attempt.</p>
+          </article>
+
+          <article class="bespoke-card" data-cursor>
+            <svg class="bespoke-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3 3 8l9 5 9-5-9-5Z"/><path d="M3 13l9 5 9-5"/>
+            </svg>
+            <h3>Wood &amp; Hide</h3>
+            <p>Open-pore veneers book-matched from a single tree; leather drawn from a single, blemish-free herd.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════ STATS ══════════════ -->
+    <section class="stats section">
+      <div class="container stats-grid">
+        <div class="stat" data-reveal>
+          <span class="stat-num" data-value="1904" data-plain>0</span>
+          <span class="stat-label">The year of the marque</span>
+        </div>
+        <div class="stat" data-reveal>
+          <span class="stat-num" data-value="44000" data-suffix="+">0</span>
+          <span class="stat-label">Paint colours, to begin with</span>
+        </div>
+        <div class="stat" data-reveal>
+          <span class="stat-num" data-value="563">0</span>
+          <span class="stat-label">Effortless brake horsepower</span>
+        </div>
+        <div class="stat" data-reveal>
+          <span class="stat-num" data-value="4796">0</span>
+          <span class="stat-label">Stars in one headliner</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════ COMMISSION / CTA ══════════════ -->
+    <section class="cta section" id="commission">
+      <div class="cta-glow" aria-hidden="true"></div>
+      <div class="container cta-inner">
+        <p class="eyebrow" data-reveal>The Commission — 05</p>
+        <h2 class="cta-title split-chars" data-reveal-title>Your motor car awaits.</h2>
+        <p class="cta-sub" data-reveal>Every Rolls-Royce begins as a conversation.<br />Ours can begin today.</p>
+        <a href="#top" class="btn btn-gold btn-lg magnetic" data-cursor data-reveal>Enquire — Goodwood, England</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ══════════════ FOOTER ══════════════ -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="brand-mono footer-mono">RR</p>
+        <p class="footer-tagline">Strive for perfection in everything you do.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="#legacy">Legacy</a>
+        <a href="#craft">Craft</a>
+        <a href="#models">Models</a>
+        <a href="#bespoke">Bespoke</a>
+        <a href="#commission">Commission</a>
+      </nav>
+      <div class="footer-note">
+        <p>An unofficial concept tribute, animated with GSAP.<br />All marks belong to Rolls-Royce Motor Cars Ltd.</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 — Concept study. Not affiliated with Rolls-Royce.</p>
+      <p>Goodwood · West Sussex · England</p>
+    </div>
+  </footer>
+
+  <!-- cursor glow (desktop, fine pointers only) -->
+  <div class="cursor-ring" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+
+  <!-- film grain -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
